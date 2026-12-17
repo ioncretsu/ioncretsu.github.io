@@ -12,15 +12,15 @@ main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
 h1{font-size:1.6rem;margin:0 0 4px;color:var(--acc)}h2{font-size:1.15rem;margin:22px 0 6px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 18px 14px;margin-top:16px}
 .mute{color:var(--mute);font-size:.9rem}a{color:var(--acc)}
-nav{display:flex;gap:10px;margin:10px 0 0}nav a{font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0}nav a{font-weight:600}nav a.on{text-decoration:none;color:var(--ink)}
 </style>
 </head>
 <body><main>
 <h1>Ficha y Cuadra</h1>
-<p class="mute">Clock &amp; Tally · Política de privacidad · Privacy policy · Última actualización: 16 de diciembre de 2026</p>
-<nav><a href="#es">Español</a><a href="#en">English</a></nav>
+<p class="mute">Clock &amp; Tally · Política de privacidad · Privacy policy · 16/12/2026</p>
+<nav><a href="#es" data-l="es">Español</a><a href="#ca" data-l="ca">Català</a><a href="#en" data-l="en">English</a><a href="#fr" data-l="fr">Français</a><a href="#pt" data-l="pt">Português</a><a href="#de" data-l="de">Deutsch</a><a href="#it" data-l="it">Italiano</a><a href="#ro" data-l="ro">Română</a><a href="#ru" data-l="ru">Русский</a><a href="#uk" data-l="uk">Українська</a></nav>
 
-<div class="card" id="es">
+<div class="card" id="es" lang="es">
 <h2>🔒 No recopilamos ningún dato tuyo</h2>
 <p>Ficha y Cuadra sirve para fichar tus horas de trabajo y calcular tu sueldo. <b>No hay servidor con tus datos</b>: tus fichajes, horas, sueldo, nóminas, gastos, fotos y ajustes se guardan <b>solo en tu móvil</b>.</p>
 <p>La copia de seguridad es un archivo normal que guardas tú, donde quieras (en el móvil, en Drive, en Archivos…). Nosotros no guardamos ninguna copia y no la vemos.</p>
@@ -40,7 +40,27 @@ nav{display:flex;gap:10px;margin:10px 0 0}nav a{font-weight:600}
 <p>La app está pensada para personas que trabajan (mayores de edad). No está dirigida a niños.</p>
 </div>
 
-<div class="card" id="en">
+<div class="card" id="ca" lang="ca">
+<h2>🔒 No recollim cap dada teva</h2>
+<p>Ficha y Cuadra serveix per fitxar les teves hores de feina i calcular el teu sou. <b>No hi ha cap servidor amb les teves dades</b>: els teus fitxatges, hores, sou, nòmines, despeses, fotos i ajustos es guarden <b>només al teu mòbil</b>.</p>
+<p>La còpia de seguretat és un fitxer normal que guardes tu, on vulguis (al mòbil, a Drive, a Fitxers…). Nosaltres no en guardem cap còpia i no la veiem.</p>
+<h2>🎁 El mes gratuït</h2>
+<p>El mes gratuït de Pro és un per compte de Google o d’Apple. El recorda el teu compte de la botiga (a Android, amb Block Store de Google; a l’iPhone, com una compra de 0 € a l’App Store). No passa per cap servidor nostre i no porta el teu nom.</p>
+<h2>💳 Pagaments</h2>
+<p>Pro es compra amb Google Play o l’App Store i va amb el teu compte de la botiga. Ells cobren i tracten les teves dades de pagament segons les seves normes. Nosaltres no veiem el teu nom, la teva targeta ni el teu compte.</p>
+<h2>✉️ Idees</h2>
+<p>Si envies una idea des de l’app, s’obre el teu correu i l’envies tu per email. Només la veu el desenvolupador.</p>
+<p>Mai no guardem la teva IP, el model del teu mòbil ni on ets. <b>No hi ha publicitat, ni estadístiques, ni seguiment, i no passem dades a ningú.</b></p>
+<h2>📷 Permisos</h2>
+<p>Les fotos de nòmines o del calendari les tries tu i es guarden al teu mòbil. Si desinstal·les l’app, s’esborra tot el que hi ha al teu mòbil.</p>
+<p>Per a qualsevol dubte: <a href="mailto:criope@protonmail.ch">criope@protonmail.ch</a>.</p>
+<h2>🧮 Avís sobre els càlculs</h2>
+<p>Els càlculs (sou, hores extra, IRPF, Seguretat Social…) són orientatius. El que val és la teva nòmina, el teu conveni i el que diguin la teva empresa o Hisenda.</p>
+<h2>👶 Menors</h2>
+<p>L’app està pensada per a persones que treballen (majors d’edat). No està adreçada a infants.</p>
+</div>
+
+<div class="card" id="en" lang="en">
 <h2>🔒 We don’t collect any of your data</h2>
 <p>Clock &amp; Tally helps you clock your working hours and calculate your pay. <b>There is no server with your data</b>: your clock-ins, hours, pay, payslips, expenses, photos and settings are stored <b>only on your phone</b>.</p>
 <p>Your backup is a normal file you keep wherever you want. We keep no copy and never see it.</p>
@@ -59,5 +79,152 @@ nav{display:flex;gap:10px;margin:10px 0 0}nav a{font-weight:600}
 <h2>👶 Children</h2>
 <p>The app is meant for working adults. It is not directed at children.</p>
 </div>
+
+<div class="card" id="fr" lang="fr">
+<h2>🔒 Nous ne collectons aucune de tes données</h2>
+<p>Clock &amp; Tally t’aide à pointer tes heures de travail et à calculer ton salaire. <b>Aucun serveur ne contient tes données</b> : tes pointages, heures, salaire, fiches de paie, dépenses, photos et réglages sont enregistrés <b>uniquement sur ton téléphone</b>.</p>
+<p>Ta sauvegarde est un fichier normal que tu gardes où tu veux (sur le téléphone, dans Drive, dans Fichiers…). Nous n’en gardons aucune copie et ne la voyons jamais.</p>
+<h2>🎁 Le mois gratuit</h2>
+<p>Le mois gratuit de Pro est limité à un par compte Google ou Apple. C’est ton compte de la boutique qui s’en souvient (sur Android avec Google Block Store ; sur iPhone comme un achat à 0 € dans l’App Store). Il ne passe par aucun de nos serveurs et ne porte pas ton nom.</p>
+<h2>💳 Paiements</h2>
+<p>Pro s’achète via Google Play ou l’App Store et reste lié à ton compte de la boutique. Ce sont eux qui encaissent et traitent tes données de paiement selon leurs propres règles. Nous ne voyons ni ton nom, ni ta carte, ni ton compte.</p>
+<h2>✉️ Idées</h2>
+<p>Si tu envoies une idée depuis l’app, ta messagerie s’ouvre et c’est toi qui l’envoies par e-mail. Seul le développeur la voit.</p>
+<p>Nous n’enregistrons jamais ton IP, le modèle de ton téléphone ni ta position. <b>Pas de publicité, pas de statistiques, pas de suivi, et nous ne transmettons aucune donnée à personne.</b></p>
+<h2>📷 Autorisations</h2>
+<p>Les photos de fiches de paie ou du calendrier, c’est toi qui les choisis, et elles restent sur ton téléphone. Si tu désinstalles l’app, tout ce qui se trouve sur ton téléphone est effacé.</p>
+<p>Pour toute question : <a href="mailto:criope@protonmail.ch">criope@protonmail.ch</a>.</p>
+<h2>🧮 À propos des calculs</h2>
+<p>Les calculs (salaire, heures supplémentaires, impôts, cotisations sociales…) sont indicatifs. Ce qui compte, c’est ta fiche de paie, ta convention collective et ce que disent ton employeur ou l’administration fiscale.</p>
+<h2>👶 Mineurs</h2>
+<p>L’app est conçue pour les personnes qui travaillent (majeures). Elle ne s’adresse pas aux enfants.</p>
+</div>
+
+<div class="card" id="pt" lang="pt">
+<h2>🔒 Não recolhemos nenhum dado teu</h2>
+<p>Clock &amp; Tally serve para registar as tuas horas de trabalho e calcular o teu salário. <b>Não há nenhum servidor com os teus dados</b>: os teus registos, horas, salário, recibos de vencimento, despesas, fotos e definições ficam guardados <b>só no teu telemóvel</b>.</p>
+<p>A cópia de segurança é um ficheiro normal que guardas tu, onde quiseres (no telemóvel, no Drive, em Ficheiros…). Nós não guardamos nenhuma cópia e não a vemos.</p>
+<h2>🎁 O mês grátis</h2>
+<p>O mês grátis do Pro é um por conta Google ou Apple. Quem se lembra dele é a tua conta da loja (no Android, com o Block Store da Google; no iPhone, como uma compra de 0 € na App Store). Não passa por nenhum servidor nosso e não leva o teu nome.</p>
+<h2>💳 Pagamentos</h2>
+<p>O Pro compra-se no Google Play ou na App Store e fica ligado à tua conta da loja. São eles que cobram e tratam os teus dados de pagamento segundo as suas regras. Nós não vemos o teu nome, o teu cartão nem a tua conta.</p>
+<h2>✉️ Ideias</h2>
+<p>Se mandares uma ideia a partir da app, abre-se o teu email e és tu que a envias. Só o programador a vê.</p>
+<p>Nunca guardamos o teu IP, o modelo do teu telemóvel nem onde estás. <b>Sem publicidade, sem estatísticas, sem rastreio, e não passamos dados a ninguém.</b></p>
+<h2>📷 Permissões</h2>
+<p>As fotos de recibos ou do calendário escolhes tu e ficam no teu telemóvel. Se desinstalares a app, apaga-se tudo o que está no teu telemóvel.</p>
+<p>Para qualquer dúvida: <a href="mailto:criope@protonmail.ch">criope@protonmail.ch</a>.</p>
+<h2>🧮 Aviso sobre os cálculos</h2>
+<p>Os cálculos (salário, horas extra, impostos, Segurança Social…) são apenas indicativos. O que conta é o teu recibo, o teu contrato coletivo e o que disserem a tua empresa ou as Finanças.</p>
+<h2>👶 Menores</h2>
+<p>A app é pensada para pessoas que trabalham (maiores de idade). Não se destina a crianças.</p>
+</div>
+
+<div class="card" id="de" lang="de">
+<h2>🔒 Wir sammeln keine Daten von dir</h2>
+<p>Clock &amp; Tally hilft dir, deine Arbeitszeit zu erfassen und deinen Lohn zu berechnen. <b>Es gibt keinen Server mit deinen Daten</b>: Deine Stempelzeiten, Stunden, dein Lohn, Lohnabrechnungen, Ausgaben, Fotos und Einstellungen werden <b>nur auf deinem Handy</b> gespeichert.</p>
+<p>Deine Sicherung ist eine normale Datei, die du selbst speicherst, wo du willst (auf dem Handy, in Drive, in Dateien …). Wir behalten keine Kopie und sehen sie nie.</p>
+<h2>🎁 Der Gratismonat</h2>
+<p>Den Gratismonat von Pro gibt es einmal pro Google- oder Apple-Konto. Dein Store-Konto merkt ihn sich (auf Android mit Google Block Store, auf dem iPhone als Kauf zu 0 € im App Store). Er läuft über keinen unserer Server und trägt nicht deinen Namen.</p>
+<h2>💳 Zahlungen</h2>
+<p>Pro wird über Google Play oder den App Store gekauft und gehört zu deinem Store-Konto. Sie kassieren und verarbeiten deine Zahlungsdaten nach ihren eigenen Regeln. Wir sehen weder deinen Namen noch deine Karte oder dein Konto.</p>
+<h2>✉️ Ideen</h2>
+<p>Wenn du aus der App eine Idee schickst, öffnet sich dein E-Mail-Programm und du sendest sie selbst. Nur der Entwickler sieht sie.</p>
+<p>Wir speichern nie deine IP-Adresse, dein Handymodell oder deinen Standort. <b>Keine Werbung, keine Statistiken, kein Tracking, und wir geben keine Daten an andere weiter.</b></p>
+<h2>📷 Berechtigungen</h2>
+<p>Fotos von Lohnabrechnungen oder vom Kalender wählst du selbst aus, und sie bleiben auf deinem Handy. Wenn du die App deinstallierst, wird alles auf deinem Handy gelöscht.</p>
+<p>Bei Fragen: <a href="mailto:criope@protonmail.ch">criope@protonmail.ch</a>.</p>
+<h2>🧮 Hinweis zu den Berechnungen</h2>
+<p>Die Berechnungen (Lohn, Überstunden, Steuern, Sozialversicherung …) sind nur Richtwerte. Maßgeblich sind deine Lohnabrechnung, dein Tarifvertrag und was dein Arbeitgeber oder das Finanzamt sagen.</p>
+<h2>👶 Minderjährige</h2>
+<p>Die App ist für berufstätige Erwachsene gedacht. Sie richtet sich nicht an Kinder.</p>
+</div>
+
+<div class="card" id="it" lang="it">
+<h2>🔒 Non raccogliamo nessun tuo dato</h2>
+<p>Clock &amp; Tally serve a timbrare le tue ore di lavoro e a calcolare il tuo stipendio. <b>Non c’è nessun server con i tuoi dati</b>: le tue timbrature, ore, stipendio, buste paga, spese, foto e impostazioni sono salvate <b>solo sul tuo telefono</b>.</p>
+<p>Il backup è un normale file che salvi tu, dove vuoi (sul telefono, su Drive, in File…). Noi non ne teniamo nessuna copia e non lo vediamo.</p>
+<h2>🎁 Il mese gratis</h2>
+<p>Il mese gratis di Pro è uno per account Google o Apple. Se lo ricorda il tuo account dello store (su Android con Google Block Store; su iPhone come un acquisto da 0 € nell’App Store). Non passa da nessun nostro server e non porta il tuo nome.</p>
+<h2>💳 Pagamenti</h2>
+<p>Pro si acquista con Google Play o l’App Store ed è legato al tuo account dello store. Sono loro a incassare e a trattare i tuoi dati di pagamento secondo le loro regole. Noi non vediamo il tuo nome, la tua carta né il tuo conto.</p>
+<h2>✉️ Idee</h2>
+<p>Se mandi un’idea dall’app, si apre la tua email e la invii tu. La vede solo lo sviluppatore.</p>
+<p>Non salviamo mai il tuo IP, il modello del tuo telefono né dove ti trovi. <b>Niente pubblicità, niente statistiche, niente tracciamento, e non passiamo dati a nessuno.</b></p>
+<h2>📷 Permessi</h2>
+<p>Le foto delle buste paga o del calendario le scegli tu e restano sul tuo telefono. Se disinstalli l’app, si cancella tutto ciò che c’è sul tuo telefono.</p>
+<p>Per qualsiasi dubbio: <a href="mailto:criope@protonmail.ch">criope@protonmail.ch</a>.</p>
+<h2>🧮 Avviso sui calcoli</h2>
+<p>I calcoli (stipendio, straordinari, tasse, contributi…) sono indicativi. Quello che vale è la tua busta paga, il tuo contratto collettivo e ciò che dicono la tua azienda o il fisco.</p>
+<h2>👶 Minori</h2>
+<p>L’app è pensata per chi lavora (maggiorenni). Non è rivolta ai bambini.</p>
+</div>
+
+<div class="card" id="ro" lang="ro">
+<h2>🔒 Nu colectăm nicio dată de-a ta</h2>
+<p>Clock &amp; Tally te ajută să-ți pontezi orele de lucru și să-ți calculezi salariul. <b>Nu există niciun server cu datele tale</b>: pontajele, orele, salariul, fluturașii, cheltuielile, pozele și setările tale se păstrează <b>doar pe telefonul tău</b>.</p>
+<p>Copia de siguranță este un fișier obișnuit pe care îl păstrezi tu, unde vrei (pe telefon, în Drive, în Fișiere…). Noi nu păstrăm nicio copie și nu o vedem.</p>
+<h2>🎁 Luna gratuită</h2>
+<p>Luna gratuită de Pro este una pe cont Google sau Apple. O ține minte contul tău din magazin (pe Android cu Google Block Store; pe iPhone ca o cumpărare de 0 € în App Store). Nu trece prin niciun server de-al nostru și nu poartă numele tău.</p>
+<h2>💳 Plăți</h2>
+<p>Pro se cumpără din Google Play sau App Store și rămâne legat de contul tău din magazin. Ei încasează și îți gestionează datele de plată după propriile reguli. Noi nu vedem numele, cardul sau contul tău.</p>
+<h2>✉️ Idei</h2>
+<p>Dacă trimiți o idee din aplicație, se deschide emailul tău și o trimiți tu. O vede doar dezvoltatorul.</p>
+<p>Nu păstrăm niciodată IP-ul tău, modelul telefonului sau locul unde te afli. <b>Fără reclame, fără statistici, fără urmărire, și nu dăm date nimănui.</b></p>
+<h2>📷 Permisiuni</h2>
+<p>Pozele cu fluturași sau cu calendarul le alegi tu și rămân pe telefonul tău. Dacă dezinstalezi aplicația, se șterge tot ce e pe telefonul tău.</p>
+<p>Pentru orice întrebare: <a href="mailto:criope@protonmail.ch">criope@protonmail.ch</a>.</p>
+<h2>🧮 Despre calcule</h2>
+<p>Calculele (salariu, ore suplimentare, impozite, contribuții…) sunt orientative. Ce contează este fluturașul tău, contractul colectiv și ce spun firma ta sau fiscul.</p>
+<h2>👶 Minori</h2>
+<p>Aplicația este gândită pentru persoane care lucrează (majore). Nu se adresează copiilor.</p>
+</div>
+
+<div class="card" id="ru" lang="ru">
+<h2>🔒 Мы не собираем никаких твоих данных</h2>
+<p>Clock &amp; Tally помогает отмечать рабочие часы и считать зарплату. <b>Нет никакого сервера с твоими данными</b>: твои отметки, часы, зарплата, расчётные листы, расходы, фото и настройки хранятся <b>только на твоём телефоне</b>.</p>
+<p>Резервная копия — это обычный файл, который ты хранишь сам, где хочешь (на телефоне, в Drive, в «Файлах»…). Мы не храним никаких копий и не видим её.</p>
+<h2>🎁 Бесплатный месяц</h2>
+<p>Бесплатный месяц Pro даётся один раз на аккаунт Google или Apple. Его запоминает твой аккаунт магазина (на Android — через Google Block Store, на iPhone — как покупка за 0 € в App Store). Он не проходит через наши серверы и не содержит твоего имени.</p>
+<h2>💳 Оплата</h2>
+<p>Pro покупается через Google Play или App Store и привязан к твоему аккаунту магазина. Они берут оплату и обрабатывают платёжные данные по своим правилам. Мы не видим ни твоего имени, ни карты, ни счёта.</p>
+<h2>✉️ Идеи</h2>
+<p>Если ты отправляешь идею из приложения, открывается твоя почта, и ты отправляешь письмо сам. Его видит только разработчик.</p>
+<p>Мы никогда не сохраняем твой IP, модель телефона или местоположение. <b>Никакой рекламы, статистики и слежки, и мы никому не передаём данные.</b></p>
+<h2>📷 Разрешения</h2>
+<p>Фото расчётных листов или календаря выбираешь ты, и они остаются на твоём телефоне. Если удалить приложение, всё, что было на телефоне, стирается.</p>
+<p>По любым вопросам: <a href="mailto:criope@protonmail.ch">criope@protonmail.ch</a>.</p>
+<h2>🧮 О расчётах</h2>
+<p>Расчёты (зарплата, сверхурочные, налоги, взносы…) носят ориентировочный характер. Главное — твой расчётный лист, коллективный договор и то, что скажут работодатель или налоговая.</p>
+<h2>👶 Несовершеннолетние</h2>
+<p>Приложение рассчитано на работающих взрослых. Оно не предназначено для детей.</p>
+</div>
+
+<div class="card" id="uk" lang="uk">
+<h2>🔒 Ми не збираємо жодних твоїх даних</h2>
+<p>Clock &amp; Tally допомагає відмічати робочі години й рахувати зарплату. <b>Немає жодного сервера з твоїми даними</b>: твої відмітки, години, зарплата, розрахункові листи, витрати, фото й налаштування зберігаються <b>лише на твоєму телефоні</b>.</p>
+<p>Резервна копія — це звичайний файл, який ти зберігаєш сам, де хочеш (на телефоні, у Drive, у «Файлах»…). Ми не зберігаємо жодних копій і не бачимо її.</p>
+<h2>🎁 Безкоштовний місяць</h2>
+<p>Безкоштовний місяць Pro надається один раз на акаунт Google або Apple. Його запам’ятовує твій акаунт магазину (на Android — через Google Block Store, на iPhone — як покупка за 0 € в App Store). Він не проходить через наші сервери й не містить твого імені.</p>
+<h2>💳 Оплата</h2>
+<p>Pro купується через Google Play або App Store і прив’язаний до твого акаунта магазину. Вони беруть оплату й обробляють платіжні дані за своїми правилами. Ми не бачимо ні твого імені, ні картки, ні рахунку.</p>
+<h2>✉️ Ідеї</h2>
+<p>Якщо ти надсилаєш ідею з застосунку, відкривається твоя пошта, і ти надсилаєш лист сам. Його бачить лише розробник.</p>
+<p>Ми ніколи не зберігаємо твою IP-адресу, модель телефона чи місцезнаходження. <b>Жодної реклами, статистики чи стеження, і ми нікому не передаємо дані.</b></p>
+<h2>📷 Дозволи</h2>
+<p>Фото розрахункових листів чи календаря обираєш ти, і вони залишаються на твоєму телефоні. Якщо видалити застосунок, усе, що було на телефоні, стирається.</p>
+<p>З будь-яких питань: <a href="mailto:criope@protonmail.ch">criope@protonmail.ch</a>.</p>
+<h2>🧮 Про розрахунки</h2>
+<p>Розрахунки (зарплата, понаднормові, податки, внески…) є орієнтовними. Головне — твій розрахунковий лист, колективний договір і те, що скажуть роботодавець або податкова.</p>
+<h2>👶 Неповнолітні</h2>
+<p>Застосунок розрахований на працюючих дорослих. Він не призначений для дітей.</p>
+</div>
+
+<script>
+(function(){var ls=["es", "ca", "en", "fr", "pt", "de", "it", "ro", "ru", "uk"],cs=document.querySelectorAll('.card'),as=document.querySelectorAll('nav a');
+function show(l){if(ls.indexOf(l)<0)return false;cs.forEach(function(c){c.style.display=c.id==l?'':'none'});as.forEach(function(a){a.className=a.dataset.l==l?'on':''});document.documentElement.lang=l;return true}
+as.forEach(function(a){a.onclick=function(e){e.preventDefault();show(a.dataset.l);history.replaceState(null,'','#'+a.dataset.l)}});
+var h=location.hash.slice(1);if(!show(h)){var n=(navigator.languages||[navigator.language||'es']);for(var i=0;i<n.length;i++){if(show(String(n[i]).slice(0,2).toLowerCase()))return}show('es')}})();
+</script>
 </main></body>
 </html>
